@@ -6,7 +6,6 @@ NoRMCorre is implemented both in Matlab (this package), and in Python as part of
 | available shifts | FFT   |  FFT, bicubic |
 | handles 3d data | YES | NO |
 | optical flow calculation | NO | YES |
-| overlap included in the size variable | NO | YES |
 | FFT windowing | YES | NO |
 | parallelization method | for each mini batch process <br> different frames in parallel | process different <br> mini batches in parallel |
 | variable for grid size | grid_size | strides | 
