@@ -10,6 +10,6 @@ NoRMCorre is implemented both in Matlab (this package), and in Python as part of
 | parallelization method | for each mini batch process <br> different frames in parallel | process different <br> mini batches in parallel |
 | variable for grid size | grid_size | strides | 
 | overlap included in grid size | NO | YES |
-| total size of each patch | grid_size + 2*overlap | strides |
+| total size of each patch | grid_size + 2*overlap | strides + overlap |
 
 
