@@ -3,7 +3,7 @@ NoRMCorre is implemented both in Matlab (this package), and in Python as part of
 | Feature/Property  |   Matlab      |  Python |
 |------------|:-------------:|:-------:|
 | online template updating |  YES| NO |
-| available shifts | FFT   |  FFT, bicubic |
+| available shifts | FFT, cubic linear   |  FFT, cubic |
 | handles 3d data | YES | NO |
 | optical flow calculation | NO | YES |
 | FFT windowing | YES | NO |
