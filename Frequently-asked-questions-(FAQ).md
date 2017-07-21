@@ -4,7 +4,7 @@ The functions give (almost) identical results. If you have access to the paralle
 
 #### - What parameters should I pick for non-rigid motion correction?
 
-That depends a lot on the properties of the dataset, e.g., existence of non-rigid motion, expression level, SNR etc. Smaller patches are preferable when there is a lot of non-rigid motion but can become less robust if the expression level is low and/or the SNR is poor. Empirically, for a standard two-photon experiment with a 512 x 512 wide FOV, taken at 30Hz, we have observed that a choice of ```grid_size = [128,128]```, ```overlap_pre = [32,32]```, ```mot_uf = 4```, ```max_shift = [20,20]```, and ```max_dev = [8,8]``` gives typically good results.
+That depends a lot on the properties of the dataset, e.g., existence of non-rigid motion, expression level, SNR etc. Smaller patches are preferable when there is a lot of non-rigid motion but can become less robust if the expression level is low and/or the SNR is poor. Empirically, for a standard two-photon experiment with a 512 x 512 wide FOV, with pixel size ~1μm x 1μm, taken at 30Hz, we have observed that a choice of ```grid_size = [128,128]```, ```overlap_pre = [32,32]```, ```mot_uf = 4```, ```max_shift = [20,20]```, and ```max_dev = [8,8]``` gives typically good results.
 
 #### - My file is too big to load in memory. What can I do?
 
