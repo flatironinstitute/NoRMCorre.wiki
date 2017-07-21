@@ -12,5 +12,6 @@ NoRMCorre is implemented both in Matlab (this package), and in Python as part of
 | overlap included in grid size | NO | YES |
 | total size of each patch | grid_size + 2*overlap | strides + overlap |
 | option for phase correlation | YES | NO |
+| offset correction due to bi-directional scanning | YES | NO |
 
 
