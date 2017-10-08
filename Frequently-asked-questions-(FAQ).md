@@ -12,7 +12,7 @@ Instead of passing an already loaded in RAM dataset as the first input ```Y``` t
 
 Similarly, the registered dataset can and should be saved directly in the hard-drive by modifying ```options.output_type```. Supported file types include ```.tif```, ```.h5``` and ```.mat``` memory mapped files.
 
-#### - Can I use this algorithm to correct 1p micro-endoscopic data?
+#### - Can I use apply algorithm to 1p micro-endoscopic data?
 
 Yes, the simple approach of 1) doing high pass spatial filtering on the data, 2) estimating motion on the high pass filtered data and 3) correcting for the estimated motion on the original data, seems to work quite well. See the script [```demo_1p.m```](https://github.com/simonsfoundation/NoRMCorre/blob/master/demo_1p.m) for details.
 
