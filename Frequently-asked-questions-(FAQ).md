@@ -10,7 +10,7 @@ That depends a lot on the properties of the dataset, e.g., existence of non-rigi
 
 Instead of passing an already loaded in RAM dataset as the first input ```Y``` to the functions [```normcorre```](https://github.com/simonsfoundation/NoRMCorre/blob/master/normcorre.m) or [```normcorre_batch```](https://github.com/simonsfoundation/NoRMCorre/blob/master/normcorre_batch.m), ```Y``` can just be a pointer to where the file is located (e.g., ```Y = 'big_file.tif'```). Supported file types include ```.tif```, ```.h5``` and ```.mat``` memory mapped files. However, make sure that when setting the ```options``` struct, ```options.d1``` and ```options.d2``` correspond to the actual dimensions of the FOV, since ```size(Y,1), size(Y,2)``` since ```Y``` is now a string. 
 
-Similarly, the registered dataset can and should be saved directly in the hard-drive by modifying ```options.output_type```. Supported file types include ```.tif```, ```.h5``` and ```.mat``` memory mapped files.
+Similarly, the registered dataset can and should be saved directly in the hard-drive by modifying ```options.output_type```. Supported file types include ```.tif```, ```.h5``` and ```.mat``` memory mapped files. See also the [motion-correction-on-large-datasets](https://github.com/flatironinstitute/NoRMCorre/wiki/Motion-correction-on-large-datasets) entry on the wiki.
 
 #### - Can I apply this algorithm to 1p micro-endoscopic data?
 
