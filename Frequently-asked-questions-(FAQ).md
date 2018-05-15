@@ -2,6 +2,9 @@
 
 The functions give (almost) identical results. If you have access to the parallel computing toolbox, normcorre_batch is much faster since it aligns different frames in parallel. However, if the FOV is very large (e.g., during volumetric 3D imaging), then normcorre_batch can potentially lead to slowdowns and memory issues since it would try to load to much data in memory at once. In this case, use of the plain normcorre function is recommended.
 
+#### - What about [```normcorre_batch_even```](https://github.com/simonsfoundation/NoRMCorre/blob/master/normcorre_batch_even.m)?
+This function will perform in parallel motion correction in the same way that ```normcorre_batch``` operates. The key difference is that all the patches are of equal size (`grid_size + overlap_pre`). This enables better vectorization and parallelization of different functions, and results in improved speed compared to ```normcorre_batch```. It can also serve as a backbone for future GPU based implementation. Currently, this method supports only cubic shifts.
+
 #### - What parameters should I pick for non-rigid motion correction?
 
 That depends a lot on the properties of the dataset, e.g., existence of non-rigid motion, expression level, SNR etc. Smaller patches are preferable when there is a lot of non-rigid motion but can become less robust if the expression level is low and/or the SNR is poor. Empirically, for a standard two-photon experiment with a 512 x 512 wide FOV, with pixel size ~1μm x 1μm, taken at 30Hz, we have observed that a choice of ```grid_size = [128,128]```, ```overlap_pre = [32,32]```, ```mot_uf = 4```, ```max_shift = [20,20]```, and ```max_dev = [8,8]``` gives typically good results.
